@@ -51,6 +51,7 @@ Or [download the latest version](https://github.com/atelier-workspace/atelier-de
 |---|---|
 | [atelier-desktop](https://github.com/atelier-workspace/atelier-desktop) | The desktop app, for macOS and Linux |
 | [atelier-core](https://github.com/atelier-workspace/atelier-core) | The Rust library under the apps: documents, storage, encryption, search and sync |
+| [atelier-docs](https://github.com/atelier-workspace/atelier-docs) | The documentation: the product spec (in French), the architecture and the design decisions |
 | [atelier-website](https://github.com/atelier-workspace/atelier-website) | The [website](https://atelier-workspace.github.io/atelier-website/) |
 
 Found a problem? [Report it](https://github.com/atelier-workspace/atelier-desktop/issues).
